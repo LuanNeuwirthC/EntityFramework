@@ -5,7 +5,7 @@ using EFProject.Models;
 
 namespace EFProject.Repositories
 {
-    // Atividade 3 - Lista de Cursos
+    // Atividade 3
     public class CursoRepository
     {
         private readonly AppDbContext _context = new AppDbContext();
@@ -21,7 +21,6 @@ namespace EFProject.Repositories
             return _context.Cursos.ToList();
         }
 
-        // Filtrar por carga horária mínima
         public List<Curso> FiltrarPorCargaHoraria(int cargaMinima)
         {
             return _context.Cursos
@@ -29,7 +28,6 @@ namespace EFProject.Repositories
                 .ToList();
         }
 
-        // Ordenar por nome
         public List<Curso> ListarOrdenadoPorNome()
         {
             return _context.Cursos

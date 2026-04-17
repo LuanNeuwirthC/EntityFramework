@@ -6,7 +6,7 @@ using EFProject.Models;
 
 namespace EFProject.Repositories
 {
-    // Atividade 2 - Cadastro de Cliente
+    // Atividade 2
     public class ClienteRepository
     {
         private readonly AppDbContext _context = new AppDbContext();
@@ -30,7 +30,6 @@ namespace EFProject.Repositories
             return _context.Clientes.FirstOrDefault(c => c.Id == id);
         }
 
-        // Desafio: buscar cliente por email
         public Cliente BuscarPorEmail(string email)
         {
             return _context.Clientes.FirstOrDefault(c => c.Email == email);

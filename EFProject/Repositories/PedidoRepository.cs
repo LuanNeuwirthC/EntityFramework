@@ -7,7 +7,7 @@ using EFProject.Models;
 
 namespace EFProject.Repositories
 {
-    // Atividade 6 - Pedido e Itens (1:N)
+// Atividade 6
     public class PedidoRepository
     {
         private readonly AppDbContext _context = new AppDbContext();
@@ -18,7 +18,6 @@ namespace EFProject.Repositories
             _context.SaveChanges();
         }
 
-        // Listar pedidos com itens (Include)
         public List<Pedido> ListarComItens()
         {
             return _context.Pedidos

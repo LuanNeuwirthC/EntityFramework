@@ -6,7 +6,7 @@ using EFProject.Models;
 
 namespace EFProject.Repositories
 {
-    // Atividade 5 - Professor e Cursos (1:N)
+    // Atividade 5 
     public class ProfessorRepository
     {
         private readonly AppDbContext _context = new AppDbContext();
@@ -17,7 +17,6 @@ namespace EFProject.Repositories
             _context.SaveChanges();
         }
 
-        // Listar professores com seus cursos (Include)
         public List<Professor> ListarComCursos()
         {
             return _context.Professores

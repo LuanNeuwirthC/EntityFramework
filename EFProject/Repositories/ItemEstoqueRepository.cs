@@ -6,7 +6,7 @@ using EFProject.Models;
 
 namespace EFProject.Repositories
 {
-    // Atividade 4 - Controle de Estoque
+    // Atividade 4
     public class ItemEstoqueRepository
     {
         private readonly AppDbContext _context = new AppDbContext();
@@ -22,7 +22,6 @@ namespace EFProject.Repositories
             return _context.ItensEstoque.ToList();
         }
 
-        // Baixa de estoque (desafio: impede estoque negativo)
         public void BaixarEstoque(int id, int quantidade)
         {
             var item = _context.ItensEstoque.Find(id);
@@ -36,7 +35,6 @@ namespace EFProject.Repositories
             _context.SaveChanges();
         }
 
-        // Listar itens com estoque baixo (abaixo de um limite)
         public List<ItemEstoque> ListarEstoqueBaixo(int limiteMinimo = 5)
         {
             return _context.ItensEstoque

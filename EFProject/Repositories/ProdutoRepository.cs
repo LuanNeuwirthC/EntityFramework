@@ -5,7 +5,7 @@ using EFProject.Models;
 
 namespace EFProject.Repositories
 {
-    // Atividade 1 - Cadastro de Produto
+   // Atividade 1
     public class ProdutoRepository
     {
         private readonly AppDbContext _context = new AppDbContext();
